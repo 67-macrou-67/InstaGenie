@@ -1,24 +1,34 @@
 
-# Baza de date locala
-instagenie.db
-*.db
-
 # Python
 __pycache__/
 *.py[cod]
 
-# Medii virtuale
-venv/
+# Virtual environment
 .venv/
+venv/
 
-# Configurari locale
-.env
+# IDE
 .idea/
 
-# Local database
+# Personal database
 instagenie.db
+*.db
 
-# Python
-__pycache__/
-*.pyc
-.venv/
+# Temporary and backup files
+main_before_recovery.py
+main_recovered_before_diacritics.py
+check_encoding.py
+fix_diacritics.py
+verify_database.py
+inspect_schema.py
+check_db.py
+
+# Archives
+*.rar
+*.zip
+
+# Accidental temporary file
+pect_schema.pypython inspect_schema.py
+
+# Database inspection script
+inspect_schema.py
