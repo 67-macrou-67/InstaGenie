@@ -14,3 +14,11 @@ venv/
 # Configurari locale
 .env
 .idea/
+
+# Local database
+instagenie.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
